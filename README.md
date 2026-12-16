@@ -1,5 +1,7 @@
 # Complete Proof of Cvetković–Rowlinson–Simić Conjecture 26 (2007)
 
+[![Verify Lean 4](https://github.com/sntntHb/signless-laplacian-conjecture26-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/signless-laplacian-conjecture26-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264802.svg)](https://doi.org/10.5281/zenodo.25264802)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
 [![unsolved-science PR #4938](https://img.shields.io/badge/unsolved--science-PR%20%234938-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4938)
