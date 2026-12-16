@@ -1,0 +1,16 @@
+{
+  "title": "Complete Proof of Cvetković–Rowlinson–Simić Conjecture 26 (2007)",
+  "description": "A complete, standalone Lean 4 (v4.36.0, Init-only) unconditional proof — including the full equality characterization — of Conjecture 26 from Dragoš Cvetković, Peter Rowlinson, and Slobodan K. Simić, \"Eigenvalue bounds for the signless Laplacian\", Publications de l'Institut Mathématique (Beograd), Nouvelle Série, tome 81(95) (2007), pp. 11–27:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
